@@ -5,8 +5,8 @@ Included in these samples are two samples of user documentation I wrote for FAST
 * The content and formatting style were created by David Henry 
 
 # Table of Contents
-1.  Part One
-2.  Part Two
+1. [ Part One](
+2. [ Part Two](
 
 
 ## The challenge of this job was: 
