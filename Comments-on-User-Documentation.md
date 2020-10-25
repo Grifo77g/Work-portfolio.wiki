@@ -6,7 +6,7 @@ Included in these samples are two samples of user documentation I wrote for FAST
 
 # Table of Contents
 1. [ Part One](https://github.com/Grifo77g/Work-portfolio/wiki/Comments-on-User-Documentation#the-challenge-of-this-job-was)
-2. [ Part Two](
+2. [ Part Two](Chart)
 
 
 ## The challenge of this job was: 
@@ -14,7 +14,7 @@ Included in these samples are two samples of user documentation I wrote for FAST
 * Adoption by franchisees of the Zirius online backup system was very important to FASTSIGNS management, who expected many franchise owners to be reluctant to spend for and adopt. 
 * FASTSIGNS had difficulty at that time in writing technical documentation that non-technical readers would use. I needed to make the documents accessible to those readers, written and organized for ease of reading.  Adoption of our products exceeded FASTSIGN’S expectations.
 
-
+## Chart
 | Column 1 | Column 2 | Column 3 |
 ---|---|---|
 |Col 1 text |Col 2 text| Col 3 text
