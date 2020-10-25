@@ -17,4 +17,6 @@ Included in these samples are two samples of user documentation I wrote for FAST
 
 ![image](https://github.com/Grifo77g/Work-portfolio/blob/main/FASTSIGNS-logo.png) 
 
+![](https://github.com/Grifo77g/Work-portfolio/blob/main/FASTSIGNS-logo.png)
+
 
