@@ -5,7 +5,7 @@ Included in these samples are two samples of user documentation I wrote for FAST
 * The content and formatting style were created by David Henry 
 
 # Table of Contents
-1. [ Part One](
+1. [ Part One](https://github.com/Grifo77g/Work-portfolio/wiki/Comments-on-User-Documentation#the-challenge-of-this-job-was)
 2. [ Part Two](
 
 
