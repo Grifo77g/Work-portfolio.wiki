@@ -8,3 +8,10 @@ Included in these samples are two samples of user documentation I wrote for FAST
 * The format for documentation used at that time by FASTSIGNS IT was blocks of text, lacking clear organization to the reader. I needed to sell a leader in their IT team on permitting the format I offered 
 * Adoption by franchisees of the Zirius online backup system was very important to FASTSIGNS management, who expected many franchise owners to be reluctant to spend for and adopt. 
 * FASTSIGNS had difficulty at that time in writing technical documentation that non-technical readers would use. I needed to make the documents accessible to those readers, written and organized for ease of reading.  Adoption of our products exceeded FASTSIGN’S expectations.
+
+
+| Column 1 | Column 2 | Column 3 |
+---|---|---|
+|Col 1 text |Col 2 text| Col 3 text
+
+
